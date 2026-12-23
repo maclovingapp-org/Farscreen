@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070C19"/><stop offset="1" stop-color="#15223F"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#060A14"/><stop offset="1" stop-color="#0B1222"/>
+    </linearGradient>
+    <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD98A"/><stop offset="1" stop-color="#F0A642"/>
+    </linearGradient>
+    <linearGradient id="reflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0A642" stop-opacity="0.26"/><stop offset="1" stop-color="#F0A642" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+  <circle cx="142" cy="168" r="7" fill="#E9EEF7" opacity="0.9"/><circle cx="236" cy="92" r="4" fill="#E9EEF7" opacity="0.6"/><circle cx="402" cy="196" r="5" fill="#E9EEF7" opacity="0.55"/><circle cx="612" cy="118" r="6" fill="#E9EEF7" opacity="0.8"/><circle cx="776" cy="214" r="4" fill="#E9EEF7" opacity="0.5"/><circle cx="884" cy="136" r="7" fill="#E9EEF7" opacity="0.85"/><circle cx="94" cy="384" r="4" fill="#E9EEF7" opacity="0.45"/><circle cx="930" cy="424" r="5" fill="#E9EEF7" opacity="0.5"/><circle cx="520" cy="66" r="4" fill="#E9EEF7" opacity="0.5"/><circle cx="322" cy="268" r="3" fill="#E9EEF7" opacity="0.4"/>
+  <rect y="700" width="1024" height="324" fill="url(#ground)"/>
+  <rect x="300" y="300" width="424" height="316" rx="58" fill="#F2B85B" opacity="0.058"/><rect x="282" y="282" width="460" height="352" rx="76" fill="#F2B85B" opacity="0.046"/><rect x="264" y="264" width="496" height="388" rx="94" fill="#F2B85B" opacity="0.034"/><rect x="246" y="246" width="532" height="424" rx="112" fill="#F2B85B" opacity="0.022"/><rect x="228" y="228" width="568" height="460" rx="130" fill="#F2B85B" opacity="0.010"/>
+  <rect x="318" y="318" width="388" height="280" rx="40" fill="url(#lamp)"/>
+  <rect x="340" y="340" width="344" height="236" rx="22" fill="#FFD98A" opacity="0.35"/>
+  <path d="M556 430 L556 532 L580 509 L597 547 L615 539 L598 501 L631 499 Z" fill="#0B1426" stroke="#0B1426" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="318" y="712" width="388" height="170" rx="30" fill="url(#reflect)"/>
+  <rect y="697" width="1024" height="7" fill="#7CC4D4"/>
+</svg>

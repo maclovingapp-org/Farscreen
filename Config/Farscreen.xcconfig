@@ -1,0 +1,9 @@
+// Shared build settings for Farscreen.
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Automatic
+// Apple silicon only.
+ARCHS = arm64
+MACOSX_DEPLOYMENT_TARGET = 26.0
+
+#include "Version.xcconfig"
+#include? "Local.xcconfig"

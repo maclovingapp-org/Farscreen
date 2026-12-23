@@ -1,0 +1,11 @@
+.DS_Store
+build/
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+# Test-only RDP server built by script/build-freerdp.sh (never shipped)
+Tools/rdp-test-server/
+Config/Local.xcconfig
+graphify-out/

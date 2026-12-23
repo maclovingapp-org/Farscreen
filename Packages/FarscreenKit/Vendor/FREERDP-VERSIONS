@@ -1,0 +1,3 @@
+FreeRDP 3.33.1 (Apache 2.0) https://github.com/FreeRDP/FreeRDP
+OpenSSL 3.5.9 (Apache 2.0) https://github.com/openssl/openssl
+Built by script/build-freerdp.sh for arm64, macOS 26.0.

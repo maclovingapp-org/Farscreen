@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9D6E8"/><stop offset="1" stop-color="#F2E3CF"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCE3EC"/><stop offset="1" stop-color="#C3CEDC"/>
+    </linearGradient>
+    <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD27A"/><stop offset="1" stop-color="#EE9B32"/>
+    </linearGradient>
+    <linearGradient id="reflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EE9B32" stop-opacity="0.3"/><stop offset="1" stop-color="#EE9B32" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+  
+  <rect y="700" width="1024" height="324" fill="url(#ground)"/>
+  <rect x="300" y="300" width="424" height="316" rx="58" fill="#FFFFFF" opacity="0.058"/><rect x="282" y="282" width="460" height="352" rx="76" fill="#FFFFFF" opacity="0.046"/><rect x="264" y="264" width="496" height="388" rx="94" fill="#FFFFFF" opacity="0.034"/><rect x="246" y="246" width="532" height="424" rx="112" fill="#FFFFFF" opacity="0.022"/><rect x="228" y="228" width="568" height="460" rx="130" fill="#FFFFFF" opacity="0.010"/>
+  <rect x="318" y="318" width="388" height="280" rx="40" fill="url(#lamp)"/>
+  <rect x="340" y="340" width="344" height="236" rx="22" fill="#FFD27A" opacity="0.35"/>
+  <path d="M556 430 L556 532 L580 509 L597 547 L615 539 L598 501 L631 499 Z" fill="#1E2B44" stroke="#1E2B44" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="318" y="712" width="388" height="170" rx="30" fill="url(#reflect)"/>
+  <rect y="697" width="1024" height="7" fill="#2F6F86"/>
+</svg>

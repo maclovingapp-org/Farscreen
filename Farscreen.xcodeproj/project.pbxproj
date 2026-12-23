@@ -1,0 +1,565 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		020D651D235540513B03ED33 /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 442D1AE9502F13ECE4F12EFC /* Onboarding.swift */; };
+		0A2BB525420F6C16E8F1E844 /* MaclovingKit in Frameworks */ = {isa = PBXBuildFile; productRef = E8CFD0D19188E784DEF98074 /* MaclovingKit */; };
+		363D22505494CAC0F2515E10 /* DebugSmoke.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C3D65412838DD5B33C0DD14 /* DebugSmoke.swift */; };
+		40EF3CC8D4C06E11BD47CFE0 /* MaclovingOnboarding in Frameworks */ = {isa = PBXBuildFile; productRef = 2E49B4706B9F52AB6F338147 /* MaclovingOnboarding */; };
+		440CB3513CCBAE9E31EF7B6D /* ComputerTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A85267AD239B110CDFF9CC7 /* ComputerTile.swift */; };
+		470FD73DDD6BDEB154965CE1 /* FarscreenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0DCC9B64EE9E0D17FCC3A5C /* FarscreenApp.swift */; };
+		4E4AC9A03C9A9B0615A0BBFD /* SessionOverlays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19CDFAEB41C56D3B1070B90B /* SessionOverlays.swift */; };
+		60EEB578F971D702A7FCBD51 /* RemoteScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C0FB7A50BCD873AC0B3D22D /* RemoteScreenView.swift */; };
+		662B9CE18D822A418B23D7F7 /* Glyphs.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA0B22A3F20F1C970700EB4C /* Glyphs.swift */; };
+		70DF2B6EB4C6F077D8634265 /* SessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B78D0E9B47FEDD47F5B993 /* SessionView.swift */; };
+		7EC9897CB0E5BC4C8DF9E254 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AED7D69C19C290CC0EFAE26 /* SettingsView.swift */; };
+		7F7E955D23BE3397A6FEA9B1 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 5B18C178DCD31717B33C72C8 /* AppIcon.icon */; };
+		8B99239AC579B29913C4575C /* DebugSnapshots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62FB1641472E40AAF60E60C6 /* DebugSnapshots.swift */; };
+		90E8730B3AD3409BA9224D73 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EB720E8083109389F6C3A16 /* LibraryView.swift */; };
+		94DD7B6F32A7CB3A171A2849 /* SessionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BB3345AACD18B14DFFE3019 /* SessionController.swift */; };
+		9DE2F3C8A165709209C5EC59 /* Discovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C19E212D5D55E6A09E9F345 /* Discovery.swift */; };
+		ABF9D91DB4EE71E7FE07E94E /* Fonts in Resources */ = {isa = PBXBuildFile; fileRef = 4D496EF4257DCFC44BDAF381 /* Fonts */; };
+		B2630B654A103E889B831C56 /* FarscreenRDP in Frameworks */ = {isa = PBXBuildFile; productRef = C18E08CBF9318F4B94DDF14E /* FarscreenRDP */; };
+		B43A307F6A7961DB72558B06 /* ScreenshotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C36CCD9E04B7E4FC9C4C50A /* ScreenshotStore.swift */; };
+		C7A8330CAD20D0A96EFD9596 /* ComputerEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1941CB1F22246D456678320 /* ComputerEditor.swift */; };
+		D693F188D734B402AAFC2A96 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AE28F2BCD588681FE1FFC2D /* DesignSystem.swift */; };
+		D7B0C3948D9534206597CAD5 /* LaunchTiming.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BA9B104D412C6C03ECB9592 /* LaunchTiming.swift */; };
+		D7CE97EB0E6A48A1FC4201CA /* FarscreenCore in Frameworks */ = {isa = PBXBuildFile; productRef = 92841117CB6D96041992D495 /* FarscreenCore */; };
+		D9AB546684B35E3FD5A4FBB4 /* FarscreenVNC in Frameworks */ = {isa = PBXBuildFile; productRef = 972F24CF59FC275639B6E335 /* FarscreenVNC */; };
+		E69EAED359C3ADA74100FBEA /* Fixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F22EC2D7FEE33CFBEC77FC2 /* Fixtures.swift */; };
+		EEFBBBFDFB4E05123072AF9C /* Acknowledgements.txt in Resources */ = {isa = PBXBuildFile; fileRef = 55510E49DD874424EDF20E71 /* Acknowledgements.txt */; };
+		F3E385DA05F24CA4E006AB03 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E711E9754FF18058E4372E4 /* AppModel.swift */; };
+		F753D96BA60BECD7B782793D /* Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F955E89D278A3F805734746 /* Controls.swift */; };
+		F922069FD8FF8F9C86DB81C9 /* MetalRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 311B2A82DBF0BE761ABF330A /* MetalRenderer.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00B78D0E9B47FEDD47F5B993 /* SessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionView.swift; sourceTree = "<group>"; };
+		0E711E9754FF18058E4372E4 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		19CDFAEB41C56D3B1070B90B /* SessionOverlays.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionOverlays.swift; sourceTree = "<group>"; };
+		1BA9B104D412C6C03ECB9592 /* LaunchTiming.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchTiming.swift; sourceTree = "<group>"; };
+		1BB3345AACD18B14DFFE3019 /* SessionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionController.swift; sourceTree = "<group>"; };
+		1C19E212D5D55E6A09E9F345 /* Discovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Discovery.swift; sourceTree = "<group>"; };
+		311B2A82DBF0BE761ABF330A /* MetalRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalRenderer.swift; sourceTree = "<group>"; };
+		33BACDFCD168A7DEB5F3F065 /* Farscreen.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Farscreen.xcconfig; sourceTree = "<group>"; };
+		3A85267AD239B110CDFF9CC7 /* ComputerTile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComputerTile.swift; sourceTree = "<group>"; };
+		3C36CCD9E04B7E4FC9C4C50A /* ScreenshotStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotStore.swift; sourceTree = "<group>"; };
+		442D1AE9502F13ECE4F12EFC /* Onboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Onboarding.swift; sourceTree = "<group>"; };
+		4AE28F2BCD588681FE1FFC2D /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		4D496EF4257DCFC44BDAF381 /* Fonts */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Fonts; path = App/Resources/Fonts; sourceTree = SOURCE_ROOT; };
+		55510E49DD874424EDF20E71 /* Acknowledgements.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Acknowledgements.txt; sourceTree = "<group>"; };
+		5B18C178DCD31717B33C72C8 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		5C3D65412838DD5B33C0DD14 /* DebugSmoke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugSmoke.swift; sourceTree = "<group>"; };
+		5F955E89D278A3F805734746 /* Controls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Controls.swift; sourceTree = "<group>"; };
+		62FB1641472E40AAF60E60C6 /* DebugSnapshots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugSnapshots.swift; sourceTree = "<group>"; };
+		6C0FB7A50BCD873AC0B3D22D /* RemoteScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteScreenView.swift; sourceTree = "<group>"; };
+		8E7E208C04D10F97912A33BA /* Farscreen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Farscreen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8EB720E8083109389F6C3A16 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		8F22EC2D7FEE33CFBEC77FC2 /* Fixtures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fixtures.swift; sourceTree = "<group>"; };
+		9AED7D69C19C290CC0EFAE26 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E0DCC9B64EE9E0D17FCC3A5C /* FarscreenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FarscreenApp.swift; sourceTree = "<group>"; };
+		E1941CB1F22246D456678320 /* ComputerEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComputerEditor.swift; sourceTree = "<group>"; };
+		E3A42E7CDE1F6E87CFE78B2E /* FarscreenKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FarscreenKit; path = Packages/FarscreenKit; sourceTree = SOURCE_ROOT; };
+		EA0B22A3F20F1C970700EB4C /* Glyphs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glyphs.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F644A5B3D4FCDEBF3F6CF954 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7CE97EB0E6A48A1FC4201CA /* FarscreenCore in Frameworks */,
+				D9AB546684B35E3FD5A4FBB4 /* FarscreenVNC in Frameworks */,
+				B2630B654A103E889B831C56 /* FarscreenRDP in Frameworks */,
+				0A2BB525420F6C16E8F1E844 /* MaclovingKit in Frameworks */,
+				40EF3CC8D4C06E11BD47CFE0 /* MaclovingOnboarding in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		04968D38C95EDE9A4D70E43D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8E7E208C04D10F97912A33BA /* Farscreen.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2EBD77334DBE833F70798BCB /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				E3A42E7CDE1F6E87CFE78B2E /* FarscreenKit */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		4981495A58D784A31EA8C979 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				E0DCC9B64EE9E0D17FCC3A5C /* FarscreenApp.swift */,
+				ADCFF4F5AEAF0419287953EB /* Debug */,
+				A2254AC94C6F13098766F412 /* Design */,
+				F222CAF81941320A9661021B /* Fixtures */,
+				EA74EEA089C3EFFAFCCA5A32 /* Model */,
+				F5578EB04A73527D5723876E /* Render */,
+				DAB8FF4160A8AA34465DE399 /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		4B8FE3D0B84B0F45A08F2E57 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				33BACDFCD168A7DEB5F3F065 /* Farscreen.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		540067F2397FD54230036701 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8F0FD294ABA024A6D29C64A9 /* Resources */,
+				4981495A58D784A31EA8C979 /* Sources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8F0FD294ABA024A6D29C64A9 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				55510E49DD874424EDF20E71 /* Acknowledgements.txt */,
+				5B18C178DCD31717B33C72C8 /* AppIcon.icon */,
+				4D496EF4257DCFC44BDAF381 /* Fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A2254AC94C6F13098766F412 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				5F955E89D278A3F805734746 /* Controls.swift */,
+				4AE28F2BCD588681FE1FFC2D /* DesignSystem.swift */,
+				EA0B22A3F20F1C970700EB4C /* Glyphs.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		ADCFF4F5AEAF0419287953EB /* Debug */ = {
+			isa = PBXGroup;
+			children = (
+				5C3D65412838DD5B33C0DD14 /* DebugSmoke.swift */,
+				62FB1641472E40AAF60E60C6 /* DebugSnapshots.swift */,
+			);
+			path = Debug;
+			sourceTree = "<group>";
+		};
+		DAB8FF4160A8AA34465DE399 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E1941CB1F22246D456678320 /* ComputerEditor.swift */,
+				3A85267AD239B110CDFF9CC7 /* ComputerTile.swift */,
+				8EB720E8083109389F6C3A16 /* LibraryView.swift */,
+				442D1AE9502F13ECE4F12EFC /* Onboarding.swift */,
+				19CDFAEB41C56D3B1070B90B /* SessionOverlays.swift */,
+				00B78D0E9B47FEDD47F5B993 /* SessionView.swift */,
+				9AED7D69C19C290CC0EFAE26 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		EA74EEA089C3EFFAFCCA5A32 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				0E711E9754FF18058E4372E4 /* AppModel.swift */,
+				1C19E212D5D55E6A09E9F345 /* Discovery.swift */,
+				1BA9B104D412C6C03ECB9592 /* LaunchTiming.swift */,
+				3C36CCD9E04B7E4FC9C4C50A /* ScreenshotStore.swift */,
+				1BB3345AACD18B14DFFE3019 /* SessionController.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		F222CAF81941320A9661021B /* Fixtures */ = {
+			isa = PBXGroup;
+			children = (
+				8F22EC2D7FEE33CFBEC77FC2 /* Fixtures.swift */,
+			);
+			path = Fixtures;
+			sourceTree = "<group>";
+		};
+		F48430B51BB46BA78FC0F7F0 = {
+			isa = PBXGroup;
+			children = (
+				540067F2397FD54230036701 /* App */,
+				4B8FE3D0B84B0F45A08F2E57 /* Config */,
+				2EBD77334DBE833F70798BCB /* Packages */,
+				04968D38C95EDE9A4D70E43D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F5578EB04A73527D5723876E /* Render */ = {
+			isa = PBXGroup;
+			children = (
+				311B2A82DBF0BE761ABF330A /* MetalRenderer.swift */,
+				6C0FB7A50BCD873AC0B3D22D /* RemoteScreenView.swift */,
+			);
+			path = Render;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7D7BB9F57CC2723681D8BAE6 /* Farscreen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD25776C46626DC470CDE82A /* Build configuration list for PBXNativeTarget "Farscreen" */;
+			buildPhases = (
+				4DFFA32850EEED0004BCE77D /* Sources */,
+				9931926D218E8743126EF911 /* Resources */,
+				F644A5B3D4FCDEBF3F6CF954 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Farscreen;
+			packageProductDependencies = (
+				92841117CB6D96041992D495 /* FarscreenCore */,
+				972F24CF59FC275639B6E335 /* FarscreenVNC */,
+				C18E08CBF9318F4B94DDF14E /* FarscreenRDP */,
+				E8CFD0D19188E784DEF98074 /* MaclovingKit */,
+				2E49B4706B9F52AB6F338147 /* MaclovingOnboarding */,
+			);
+			productName = Farscreen;
+			productReference = 8E7E208C04D10F97912A33BA /* Farscreen.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DA082835B338ACD3B1CCAE4B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					7D7BB9F57CC2723681D8BAE6 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B8AB63891680CD1018AFE746 /* Build configuration list for PBXProject "Farscreen" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F48430B51BB46BA78FC0F7F0;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A7C0F161AF13F4FBEE6105E5 /* XCRemoteSwiftPackageReference "macloving-kit" */,
+				E3060B9226A848255CFC4513 /* XCLocalSwiftPackageReference "Packages/FarscreenKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 04968D38C95EDE9A4D70E43D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7D7BB9F57CC2723681D8BAE6 /* Farscreen */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9931926D218E8743126EF911 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EEFBBBFDFB4E05123072AF9C /* Acknowledgements.txt in Resources */,
+				7F7E955D23BE3397A6FEA9B1 /* AppIcon.icon in Resources */,
+				ABF9D91DB4EE71E7FE07E94E /* Fonts in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4DFFA32850EEED0004BCE77D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3E385DA05F24CA4E006AB03 /* AppModel.swift in Sources */,
+				C7A8330CAD20D0A96EFD9596 /* ComputerEditor.swift in Sources */,
+				440CB3513CCBAE9E31EF7B6D /* ComputerTile.swift in Sources */,
+				F753D96BA60BECD7B782793D /* Controls.swift in Sources */,
+				363D22505494CAC0F2515E10 /* DebugSmoke.swift in Sources */,
+				8B99239AC579B29913C4575C /* DebugSnapshots.swift in Sources */,
+				D693F188D734B402AAFC2A96 /* DesignSystem.swift in Sources */,
+				9DE2F3C8A165709209C5EC59 /* Discovery.swift in Sources */,
+				470FD73DDD6BDEB154965CE1 /* FarscreenApp.swift in Sources */,
+				E69EAED359C3ADA74100FBEA /* Fixtures.swift in Sources */,
+				662B9CE18D822A418B23D7F7 /* Glyphs.swift in Sources */,
+				D7B0C3948D9534206597CAD5 /* LaunchTiming.swift in Sources */,
+				90E8730B3AD3409BA9224D73 /* LibraryView.swift in Sources */,
+				F922069FD8FF8F9C86DB81C9 /* MetalRenderer.swift in Sources */,
+				020D651D235540513B03ED33 /* Onboarding.swift in Sources */,
+				60EEB578F971D702A7FCBD51 /* RemoteScreenView.swift in Sources */,
+				B43A307F6A7961DB72558B06 /* ScreenshotStore.swift in Sources */,
+				94DD7B6F32A7CB3A171A2849 /* SessionController.swift in Sources */,
+				4E4AC9A03C9A9B0615A0BBFD /* SessionOverlays.swift in Sources */,
+				70DF2B6EB4C6F077D8634265 /* SessionView.swift in Sources */,
+				7EC9897CB0E5BC4C8DF9E254 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		02D8A46CBDED2704134797D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Farscreen.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.farscreen;
+				PRODUCT_NAME = Farscreen;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		79BA2D7784A2A6F2A4C956DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Farscreen.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = YES;
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.farscreen;
+				PRODUCT_NAME = Farscreen;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			};
+			name = Debug;
+		};
+		A26596AD90506E289C4DACBB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 33BACDFCD168A7DEB5F3F065 /* Farscreen.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F4640AEBCBBBE04530F2CFC7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 33BACDFCD168A7DEB5F3F065 /* Farscreen.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AD25776C46626DC470CDE82A /* Build configuration list for PBXNativeTarget "Farscreen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				79BA2D7784A2A6F2A4C956DF /* Debug */,
+				02D8A46CBDED2704134797D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B8AB63891680CD1018AFE746 /* Build configuration list for PBXProject "Farscreen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A26596AD90506E289C4DACBB /* Debug */,
+				F4640AEBCBBBE04530F2CFC7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		E3060B9226A848255CFC4513 /* XCLocalSwiftPackageReference "Packages/FarscreenKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/FarscreenKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A7C0F161AF13F4FBEE6105E5 /* XCRemoteSwiftPackageReference "macloving-kit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/maclovingapp-org/macloving-kit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2E49B4706B9F52AB6F338147 /* MaclovingOnboarding */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A7C0F161AF13F4FBEE6105E5 /* XCRemoteSwiftPackageReference "macloving-kit" */;
+			productName = MaclovingOnboarding;
+		};
+		92841117CB6D96041992D495 /* FarscreenCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FarscreenCore;
+		};
+		972F24CF59FC275639B6E335 /* FarscreenVNC */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FarscreenVNC;
+		};
+		C18E08CBF9318F4B94DDF14E /* FarscreenRDP */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FarscreenRDP;
+		};
+		E8CFD0D19188E784DEF98074 /* MaclovingKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A7C0F161AF13F4FBEE6105E5 /* XCRemoteSwiftPackageReference "macloving-kit" */;
+			productName = MaclovingKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DA082835B338ACD3B1CCAE4B /* Project object */;
+}
